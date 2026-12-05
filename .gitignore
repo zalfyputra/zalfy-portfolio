@@ -45,6 +45,9 @@ next-env.d.ts
 # ignore cursor
 .cursor/
 
+# ignore zed
+.zed/
+
 # ignore .gitignore
 .gitignore
 
