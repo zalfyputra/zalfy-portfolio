@@ -12,21 +12,21 @@ import { Download, Github, Linkedin, Mail, CodeXml, Code } from "lucide-react"
 export default function Home() {
   const timeline = [
     {
-      year: "March 2026 - Present",
-      title: "Software Engineer",
+      year: "March 2026 - Nov 2026",
+      title: "Software Engineer - Backend",
       company: "Flip",
       companyLogo: "/flip.png",
       type: "Full-time",
       achievements: [
-        "Building and scaling Gogogo, Flip's game top-up platform",
-        "Contributing across backend services, web frontend, supplier integrations, and admin tools",
-        "Developing core pieces of Gogogo's internationalization platform to serve multi-region markets",
-        "More coming soon...",
+        "Built and scaled Gogogo, Flip's game and digital products top-up platform",
+        "Contributed across web frontend, backend services, payment & supplier integrations, and admin tools",
+        "Owned and developed core pieces of Gogogo's internationalization platform to serve multi-region markets",
+        "Participated in production deployments, monitored application logs, and incident handling",
       ],
     },
     {
       year: "Sep 2025 - Feb 2026",
-      title: "Software Engineer",
+      title: "Software Engineer - Backend",
       company: "Grab",
       companyLogo: "/grab.png",
       type: "Internship",
@@ -38,7 +38,7 @@ export default function Home() {
     },
     {
       year: "Mar 2025 - Sep 2025",
-      title: "Software Engineer",
+      title: "IT Automation Intern",
       company: "Bank Jago",
       companyLogo: "/jago.png",
       type: "Internship",
@@ -76,31 +76,44 @@ export default function Home() {
 
   const projects = [
     {
-      title: "LumenLab: AI Research Hub",
-      description: "Organize users' papers and experiments, then utilize AI to summarize and answer questions about the their reading.",
-      image: "/projects/ai-chat.jpg",
-      techStack: ["Next.js", "FastAPI", "LangGraph", "LangChain", "PostgreSQL"],
+      title: "Clover",
+      role: "personal",
+      description: "Simpler and faster Clickup-style task managemet app. Support multiple users across any devices.",
+      image: "/projects/dashboard.jpg",
+      techStack: ["Next.js", "Tailwind", "Supabase", "Zod", "Vitest"],
       demoUrl: "#",
-      repoUrl: "https://github.com/zalfyputra/LumenLab",
+      repoUrl: "https://github.com/zalfyputra/Clover",
+    },
+    {
+      title: "Gogogo ID and PH",
+      role: "contributed",
+      demoLabel: "Visit Website",
+      description: "Flip's voucher games top-up platform. Support multi-region market across SEA and multiple payment processors.",
+      image: "#",
+      techStack: ["Next.js", "Tailwind", "Go", "PostgreSQL", "Google Cloud Platform"],
+      demoUrl: "https://gogogo.com",
     },
     {
       title: "FitBuddy: AI Nutrition Assistant",
+      role: "personal",
       description: "A real-time chat application powered by AI that helps users plan workouts, track calories, or ask fitness questions.",
       image: "/projects/ai-chat.jpg",
-      techStack: ["Next.js", "Golang", "LangGraph", "LangChain", "PostgreSQL"],
+      techStack: ["Next.js", "Go", "LangGraph", "LangChain", "PostgreSQL"],
       demoUrl: "#",
       repoUrl: "https://github.com/zalfyputra/FitBuddy",
     },
     {
       title: "Jago & DKatalis Asset Tracker",
+      role: "contributed",
       description: "Web solution to enhance the efficiency of asset management and streamline the auditing of company-owned devices.",
       image: "/projects/ecommerce.jpg",
-      techStack: ["Next.js", "Golang", "PostgeSQL"],
+      techStack: ["Next.js", "Go", "PostgeSQL"],
       demoUrl: "#",
-      repoUrl: "#",
+      repoUrl: "https://github.com/zalfyputra/jago-asset-tracker",
     },
     {
       title: "STRAM FTUI Dashboard",
+      role: "personal",
       description: "Real-time road traffic monitoring system in FTUI for automatic vehicle type identification and accurate speed detection.",
       image: "/projects/dashboard.jpg", // Replace with your image
       techStack: ["React.js", "Firebase", "Raspberry Pi", "YOLOv8", "TensorFlow"],
@@ -109,19 +122,12 @@ export default function Home() {
     },
     {
       title: "GMF AeroAsia DOA Dashboard",
+      role: "contributed",
       description: "A web solution to improve aircraft design workflow efficiency and accelerating processing of audit reports.",
       image: "/projects/dashboard.jpg", // Replace with your image
       techStack: ["TypeScript", "AngularJS", "NestJS", "PostgreSQL", "Google Cloud Platform"],
       demoUrl: "#",
       repoUrl: "https://github.com/zalfyputra/Dashboard-DOA-GMF",
-    },
-    {
-      title: "ArtNaon (Backend)",
-      description: "AI-powered painting genre detection mobile app that allows users to upload a painting and get a genre prediction with 95% accuracy.",
-      image: "/projects/dashboard.jpg", // Replace with your image
-      techStack: ["JavaScript", "Node.js", "Flask", "MySQL", "Docker", "Google Cloud Platform"],
-      demoUrl: "#",
-      repoUrl: "https://github.com/zalfyputra/ArtNaon-CC",
     },
   ]
 
@@ -174,7 +180,7 @@ export default function Home() {
               style={{ "--d": "600ms" } as React.CSSProperties}
             >
               <Button size="lg" className="gap-2" asChild>
-                <a href="https://drive.google.com/file/d/1DXTWlhHIj31xeqRH4Q4BTgSbjgrQF1xn/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                <a href="https://drive.google.com/file/d/16p-BVtnUxpCmxgwvSauXc88C1elM7W0i/view?usp=sharing" target="_blank" rel="noopener noreferrer">
                   <Download className="w-5 h-5" />
                   Download CV
                 </a>
@@ -285,6 +291,9 @@ export default function Home() {
                 </div>
 
                 <CardHeader>
+                  <Badge variant="outline" className="w-fit text-xs mb-2">
+                    {project.role === "contributed" ? "Contributed" : "Personal Project"}
+                  </Badge>
                   <CardTitle className="text-xl">{project.title}</CardTitle>
                   <CardDescription className="text-base">
                     {project.description}
@@ -306,18 +315,22 @@ export default function Home() {
 
                   {/* Buttons */}
                   <div className="flex gap-3 pt-2">
-                    <Button asChild size="sm" className="flex-1">
-                      <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
-                        <Code className="w-4 h-4 mr-1" />
-                        Demo
-                      </a>
-                    </Button>
-                    <Button asChild size="sm" variant="outline" className="flex-1">
-                      <a href={project.repoUrl} target="_blank" rel="noopener noreferrer">
-                        <Github className="w-4 h-4 mr-1" />
-                        Code
-                      </a>
-                    </Button>
+                    {project.demoUrl !== "#" && (
+                      <Button asChild size="sm" className="flex-1">
+                        <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
+                          <Code className="w-4 h-4 mr-1" />
+                          {project.demoLabel ?? "Demo"}
+                        </a>
+                      </Button>
+                    )}
+                    {project.repoUrl && (
+                      <Button asChild size="sm" variant="outline" className="flex-1">
+                        <a href={project.repoUrl} target="_blank" rel="noopener noreferrer">
+                          <Github className="w-4 h-4 mr-1" />
+                          Code
+                        </a>
+                      </Button>
+                    )}
                   </div>
                 </CardContent>
               </Card>
