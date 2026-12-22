@@ -76,10 +76,19 @@ export default function Home() {
 
   const projects = [
     {
+      title: "Outpost",
+      role: "personal",
+      description: "Backend for a digital product and voucher top-up system (simulated payment and supplier).",
+      image: "#",
+      techStack: ["Go", "PostgreSQL", "OpenTelemetry", "Grafana"],
+      demoUrl: "#",
+      repoUrl: "https://github.com/zalfyputra/Outpost",
+    },
+    {
       title: "Clover",
       role: "personal",
       description: "Simpler and faster Clickup-style task managemet app. Support multiple users across any devices.",
-      image: "/projects/dashboard.jpg",
+      image: "#",
       techStack: ["Next.js", "Tailwind", "Supabase", "Zod", "Vitest"],
       demoUrl: "#",
       repoUrl: "https://github.com/zalfyputra/Clover",
@@ -98,25 +107,16 @@ export default function Home() {
       role: "personal",
       description: "A real-time chat application powered by AI that helps users plan workouts, track calories, or ask fitness questions.",
       image: "/projects/ai-chat.jpg",
-      techStack: ["Next.js", "Go", "LangGraph", "LangChain", "PostgreSQL"],
+      techStack: ["Next.js", "Go", "PostgreSQL", "LangGraph"],
       demoUrl: "#",
       repoUrl: "https://github.com/zalfyputra/FitBuddy",
-    },
-    {
-      title: "Jago & DKatalis Asset Tracker",
-      role: "contributed",
-      description: "Web solution to enhance the efficiency of asset management and streamline the auditing of company-owned devices.",
-      image: "/projects/ecommerce.jpg",
-      techStack: ["Next.js", "Go", "PostgeSQL"],
-      demoUrl: "#",
-      repoUrl: "https://github.com/zalfyputra/jago-asset-tracker",
     },
     {
       title: "STRAM FTUI Dashboard",
       role: "personal",
       description: "Real-time road traffic monitoring system in FTUI for automatic vehicle type identification and accurate speed detection.",
       image: "/projects/dashboard.jpg", // Replace with your image
-      techStack: ["React.js", "Firebase", "Raspberry Pi", "YOLOv8", "TensorFlow"],
+      techStack: ["React.js", "Firebase", "Raspberry Pi", "YOLOv8"],
       demoUrl: "http://stram.vercel.app",
       repoUrl: "http://github.com/zalfyputra/STRAM",
     },
@@ -125,7 +125,7 @@ export default function Home() {
       role: "contributed",
       description: "A web solution to improve aircraft design workflow efficiency and accelerating processing of audit reports.",
       image: "/projects/dashboard.jpg", // Replace with your image
-      techStack: ["TypeScript", "AngularJS", "NestJS", "PostgreSQL", "Google Cloud Platform"],
+      techStack: ["Angular.js", "Nest.js", "PostgreSQL", "Google Cloud Platform"],
       demoUrl: "#",
       repoUrl: "https://github.com/zalfyputra/Dashboard-DOA-GMF",
     },
@@ -180,7 +180,7 @@ export default function Home() {
               style={{ "--d": "600ms" } as React.CSSProperties}
             >
               <Button size="lg" className="gap-2" asChild>
-                <a href="https://drive.google.com/file/d/16p-BVtnUxpCmxgwvSauXc88C1elM7W0i/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                <a href="https://docs.google.com/document/d/1I6DJAx2j-Mg3AqwlshSQ45xQi5-lOkhE7Tj9IXPKYu8/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
                   <Download className="w-5 h-5" />
                   Download CV
                 </a>
