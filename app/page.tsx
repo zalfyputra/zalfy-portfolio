@@ -76,13 +76,13 @@ export default function Home() {
 
   const projects = [
     {
-      title: "Outpost",
+      title: "Topup Engine",
       role: "personal",
       description: "Backend for a digital product and voucher top-up system (simulated payment and supplier).",
       image: "#",
       techStack: ["Go", "PostgreSQL", "OpenTelemetry", "Grafana"],
       demoUrl: "#",
-      repoUrl: "https://github.com/zalfyputra/Outpost",
+      repoUrl: "https://github.com/zalfyputra/topup-engine",
     },
     {
       title: "Clover",
